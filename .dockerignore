@@ -1,0 +1,12 @@
+.env
+.venv/
+model/
+__pycache__/
+dist/
+replies.json
+
+data/*.pdf
+data/*.faiss
+data/manifest.json
+*.bundle
+*.pyc
